@@ -1,0 +1,9 @@
+{
+  "name": "Packed Causal Memory + Dirichlet Candidate (WIP)",
+  "author": "TODO",
+  "github_id": "TODO",
+  "date": "2026-03-27",
+  "val_bpb": -1.0,
+  "bytes_total": -1,
+  "blurb": "Working candidate folder for a static train-derived causal n-gram memory plus neural mixing path. Placeholder metadata until real runs and artifact sizes are recorded."
+}
